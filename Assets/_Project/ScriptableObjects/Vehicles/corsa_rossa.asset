@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7370dcc75c984466f8ab983c655fc60d, type: 3}
+  m_Name: corsa_rossa
+  m_EditorClassIdentifier: Assembly-CSharp::VelocityX.VehicleData
+  id: corsa_rossa
+  displayName: Corsa Rossa
+  maker: Rossetti
+  carClass: 1
+  description: A mid-engined V8 with a flat-plane shriek to 8,500 rpm. Sculpted curves and razor-sharp turn-in.
+  price: 145000
+  topSpeedKmh: 340
+  zeroTo100: 2.9
+  powerKW: 530
+  massKg: 1480
+  grip: 1.95
+  handling: 1.1
+  brakeTorque: 4500
+  drivetrain: 0
+  gears: 7
+  redlineRpm: 8500
+  idleRpm: 1000
+  driftiness: 0.6
+  cylinders: 8
+  soundPitch: 1.15
+  soundRoughness: 0.45
+  length: 4.6
+  width: 1.98
+  wheelbase: 2.65
+  frontOverhangShare: 0.45
+  wheelRadius: 0.35
+  tireWidth: 0.31
+  groundClearance: 0.11
+  noseHeight: 0.58
+  hoodHeight: 0.83
+  deckHeight: 1.03
+  tailHeight: 1
+  roofHeight: 1.2
+  cabinFront: 0.66
+  cabinRear: 0.38
+  windscreenShare: 0.5
+  rearWindowShare: 0.42
+  roofWidth: 0.66
+  tumblehome: 0.18
+  squareness: 2.6
+  fenderBulge: 0.1
+  noseWidth: 0.84
+  waist: 0.9
+  tailWidth: 0.96
+  stockSpoiler: 1
+  headlightStyle: 1
+  taillightStyle: 1
+  sideIntakes: 1
+  hoodVents: 0
+  exhaustStyle: 1
+  defaultColor: {r: 0.78, g: 0.02, b: 0.02, a: 1}
+  defaultRimStyle: 0
+  defaultFinish: 1
+  defaultCaliperColor: {r: 1, g: 0.74, b: 0.02, a: 1}
+  defaultRimColor: {r: 0.06, g: 0.062, b: 0.068, a: 1}
+  modelPrefab: {fileID: 0}
+  modelYaw: 0
+  modelOffset: {x: 0, y: 0, z: 0}

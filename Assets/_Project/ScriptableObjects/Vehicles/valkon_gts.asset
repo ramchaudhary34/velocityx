@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7370dcc75c984466f8ab983c655fc60d, type: 3}
+  m_Name: valkon_gts
+  m_EditorClassIdentifier: Assembly-CSharp::VelocityX.VehicleData
+  id: valkon_gts
+  displayName: Valkon GT-S
+  maker: Valkon
+  carClass: 0
+  description: Long bonnet, twin-turbo V8 thunder and a cockpit pushed far back. A grand tourer that loves fast sweeping bends.
+  price: 45000
+  topSpeedKmh: 318
+  zeroTo100: 3.6
+  powerKW: 430
+  massKg: 1600
+  grip: 1.8
+  handling: 0.95
+  brakeTorque: 4000
+  drivetrain: 0
+  gears: 7
+  redlineRpm: 7200
+  idleRpm: 850
+  driftiness: 0.75
+  cylinders: 8
+  soundPitch: 0.85
+  soundRoughness: 0.85
+  length: 4.6
+  width: 1.96
+  wheelbase: 2.63
+  frontOverhangShare: 0.5
+  wheelRadius: 0.35
+  tireWidth: 0.3
+  groundClearance: 0.12
+  noseHeight: 0.66
+  hoodHeight: 0.93
+  deckHeight: 0.99
+  tailHeight: 0.95
+  roofHeight: 1.27
+  cabinFront: 0.5
+  cabinRear: 0.2
+  windscreenShare: 0.42
+  rearWindowShare: 0.55
+  roofWidth: 0.7
+  tumblehome: 0.15
+  squareness: 3
+  fenderBulge: 0.07
+  noseWidth: 0.82
+  waist: 0.96
+  tailWidth: 0.96
+  stockSpoiler: 1
+  headlightStyle: 0
+  taillightStyle: 2
+  sideIntakes: 0
+  hoodVents: 1
+  exhaustStyle: 1
+  defaultColor: {r: 0.05, g: 0.28, b: 0.16, a: 1}
+  defaultRimStyle: 3
+  defaultFinish: 1
+  defaultCaliperColor: {r: 1, g: 0.74, b: 0.02, a: 1}
+  defaultRimColor: {r: 0.06, g: 0.062, b: 0.068, a: 1}
+  modelPrefab: {fileID: 0}
+  modelYaw: 0
+  modelOffset: {x: 0, y: 0, z: 0}

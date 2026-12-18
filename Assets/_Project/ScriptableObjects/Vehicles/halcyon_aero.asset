@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7370dcc75c984466f8ab983c655fc60d, type: 3}
+  m_Name: halcyon_aero
+  m_EditorClassIdentifier: Assembly-CSharp::VelocityX.VehicleData
+  id: halcyon_aero
+  displayName: Halcyon Aero
+  maker: Halcyon
+  carClass: 1
+  description: A teardrop canopy wrapped around a carbon tub. Feather-light, endlessly agile and devastating on the brakes.
+  price: 175000
+  topSpeedKmh: 341
+  zeroTo100: 2.8
+  powerKW: 560
+  massKg: 1420
+  grip: 2
+  handling: 1.15
+  brakeTorque: 4700
+  drivetrain: 0
+  gears: 7
+  redlineRpm: 8500
+  idleRpm: 1000
+  driftiness: 0.55
+  cylinders: 8
+  soundPitch: 1.05
+  soundRoughness: 0.55
+  length: 4.55
+  width: 1.95
+  wheelbase: 2.67
+  frontOverhangShare: 0.44
+  wheelRadius: 0.35
+  tireWidth: 0.31
+  groundClearance: 0.11
+  noseHeight: 0.55
+  hoodHeight: 0.8
+  deckHeight: 1
+  tailHeight: 0.95
+  roofHeight: 1.18
+  cabinFront: 0.72
+  cabinRear: 0.4
+  windscreenShare: 0.55
+  rearWindowShare: 0.4
+  roofWidth: 0.6
+  tumblehome: 0.22
+  squareness: 2.5
+  fenderBulge: 0.09
+  noseWidth: 0.82
+  waist: 0.88
+  tailWidth: 0.95
+  stockSpoiler: 2
+  headlightStyle: 2
+  taillightStyle: 0
+  sideIntakes: 1
+  hoodVents: 0
+  exhaustStyle: 2
+  defaultColor: {r: 0, g: 0.55, b: 0.72, a: 1}
+  defaultRimStyle: 1
+  defaultFinish: 1
+  defaultCaliperColor: {r: 1, g: 0.74, b: 0.02, a: 1}
+  defaultRimColor: {r: 0.06, g: 0.062, b: 0.068, a: 1}
+  modelPrefab: {fileID: 0}
+  modelYaw: 0
+  modelOffset: {x: 0, y: 0, z: 0}

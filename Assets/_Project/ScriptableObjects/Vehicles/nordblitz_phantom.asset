@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7370dcc75c984466f8ab983c655fc60d, type: 3}
+  m_Name: nordblitz_phantom
+  m_EditorClassIdentifier: Assembly-CSharp::VelocityX.VehicleData
+  id: nordblitz_phantom
+  displayName: Nordblitz Phantom
+  maker: Nordblitz
+  carClass: 2
+  description: 'Scandinavian engineering taken to extremes: a 1,340 hp twin-turbo V8, a giant rear wing and astonishing downforce.'
+  price: 380000
+  topSpeedKmh: 410
+  zeroTo100: 2.5
+  powerKW: 1000
+  massKg: 1420
+  grip: 2.1
+  handling: 1.1
+  brakeTorque: 5300
+  drivetrain: 0
+  gears: 7
+  redlineRpm: 8800
+  idleRpm: 1000
+  driftiness: 0.5
+  cylinders: 8
+  soundPitch: 1
+  soundRoughness: 0.6
+  length: 4.4
+  width: 2
+  wheelbase: 2.66
+  frontOverhangShare: 0.44
+  wheelRadius: 0.36
+  tireWidth: 0.33
+  groundClearance: 0.1
+  noseHeight: 0.54
+  hoodHeight: 0.79
+  deckHeight: 0.99
+  tailHeight: 0.95
+  roofHeight: 1.13
+  cabinFront: 0.7
+  cabinRear: 0.42
+  windscreenShare: 0.56
+  rearWindowShare: 0.36
+  roofWidth: 0.62
+  tumblehome: 0.2
+  squareness: 3.2
+  fenderBulge: 0.11
+  noseWidth: 0.83
+  waist: 0.88
+  tailWidth: 0.95
+  stockSpoiler: 3
+  headlightStyle: 0
+  taillightStyle: 1
+  sideIntakes: 1
+  hoodVents: 1
+  exhaustStyle: 2
+  defaultColor: {r: 0.93, g: 0.94, b: 0.95, a: 1}
+  defaultRimStyle: 1
+  defaultFinish: 1
+  defaultCaliperColor: {r: 1, g: 0.74, b: 0.02, a: 1}
+  defaultRimColor: {r: 0.06, g: 0.062, b: 0.068, a: 1}
+  modelPrefab: {fileID: 0}
+  modelYaw: 0
+  modelOffset: {x: 0, y: 0, z: 0}

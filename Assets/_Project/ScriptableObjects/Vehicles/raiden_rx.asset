@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7370dcc75c984466f8ab983c655fc60d, type: 3}
+  m_Name: raiden_rx
+  m_EditorClassIdentifier: Assembly-CSharp::VelocityX.VehicleData
+  id: raiden_rx
+  displayName: Raiden RX-R
+  maker: Raiden
+  carClass: 0
+  description: Twin-turbo V6, all-wheel drive and a computer for a brain. Brutal launches and grip in every weather.
+  price: 70000
+  topSpeedKmh: 320
+  zeroTo100: 2.9
+  powerKW: 450
+  massKg: 1750
+  grip: 2
+  handling: 0.95
+  brakeTorque: 4300
+  drivetrain: 1
+  gears: 6
+  redlineRpm: 7100
+  idleRpm: 900
+  driftiness: 0.35
+  cylinders: 6
+  soundPitch: 0.95
+  soundRoughness: 0.7
+  length: 4.7
+  width: 1.9
+  wheelbase: 2.78
+  frontOverhangShare: 0.5
+  wheelRadius: 0.35
+  tireWidth: 0.29
+  groundClearance: 0.13
+  noseHeight: 0.7
+  hoodHeight: 0.95
+  deckHeight: 1.05
+  tailHeight: 1.02
+  roofHeight: 1.37
+  cabinFront: 0.62
+  cabinRear: 0.24
+  windscreenShare: 0.36
+  rearWindowShare: 0.38
+  roofWidth: 0.78
+  tumblehome: 0.1
+  squareness: 4.2
+  fenderBulge: 0.05
+  noseWidth: 0.9
+  waist: 0.98
+  tailWidth: 0.98
+  stockSpoiler: 2
+  headlightStyle: 2
+  taillightStyle: 1
+  sideIntakes: 0
+  hoodVents: 1
+  exhaustStyle: 1
+  defaultColor: {r: 0.05, g: 0.1, b: 0.35, a: 1}
+  defaultRimStyle: 3
+  defaultFinish: 1
+  defaultCaliperColor: {r: 1, g: 0.74, b: 0.02, a: 1}
+  defaultRimColor: {r: 0.06, g: 0.062, b: 0.068, a: 1}
+  modelPrefab: {fileID: 0}
+  modelYaw: 0
+  modelOffset: {x: 0, y: 0, z: 0}

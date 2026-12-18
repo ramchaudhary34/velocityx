@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7370dcc75c984466f8ab983c655fc60d, type: 3}
+  m_Name: toro_furioso
+  m_EditorClassIdentifier: Assembly-CSharp::VelocityX.VehicleData
+  id: toro_furioso
+  displayName: Toro Furioso
+  maker: Taurino
+  carClass: 1
+  description: A wedge of carbon and fury with a naturally aspirated V12 behind your head. Sharp angles, scissor-door drama.
+  price: 160000
+  topSpeedKmh: 350
+  zeroTo100: 2.8
+  powerKW: 580
+  massKg: 1550
+  grip: 1.95
+  handling: 1
+  brakeTorque: 4600
+  drivetrain: 1
+  gears: 7
+  redlineRpm: 9200
+  idleRpm: 1000
+  driftiness: 0.45
+  cylinders: 12
+  soundPitch: 1.1
+  soundRoughness: 0.5
+  length: 4.8
+  width: 2.05
+  wheelbase: 2.7
+  frontOverhangShare: 0.42
+  wheelRadius: 0.36
+  tireWidth: 0.33
+  groundClearance: 0.11
+  noseHeight: 0.55
+  hoodHeight: 0.82
+  deckHeight: 1.02
+  tailHeight: 0.98
+  roofHeight: 1.15
+  cabinFront: 0.7
+  cabinRear: 0.42
+  windscreenShare: 0.55
+  rearWindowShare: 0.35
+  roofWidth: 0.62
+  tumblehome: 0.2
+  squareness: 4.5
+  fenderBulge: 0.04
+  noseWidth: 0.84
+  waist: 0.92
+  tailWidth: 0.97
+  stockSpoiler: 2
+  headlightStyle: 0
+  taillightStyle: 2
+  sideIntakes: 1
+  hoodVents: 1
+  exhaustStyle: 2
+  defaultColor: {r: 1, g: 0.42, b: 0.02, a: 1}
+  defaultRimStyle: 2
+  defaultFinish: 1
+  defaultCaliperColor: {r: 1, g: 0.74, b: 0.02, a: 1}
+  defaultRimColor: {r: 0.06, g: 0.062, b: 0.068, a: 1}
+  modelPrefab: {fileID: 0}
+  modelYaw: 0
+  modelOffset: {x: 0, y: 0, z: 0}

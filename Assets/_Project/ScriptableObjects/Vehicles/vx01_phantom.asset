@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7370dcc75c984466f8ab983c655fc60d, type: 3}
+  m_Name: vx01_phantom
+  m_EditorClassIdentifier: Assembly-CSharp::VelocityX.VehicleData
+  id: vx01_phantom
+  displayName: VX-01 Phantom
+  maker: Velocity X
+  carClass: 2
+  description: The house hypercar. Carbon tub, active aero and a twin-turbo V8 hybrid. Extremely low, extremely wide, extremely fast.
+  price: 500000
+  topSpeedKmh: 410
+  zeroTo100: 2.3
+  powerKW: 1050
+  massKg: 1520
+  grip: 2.25
+  handling: 1.1
+  brakeTorque: 5800
+  drivetrain: 1
+  gears: 8
+  redlineRpm: 9200
+  idleRpm: 1000
+  driftiness: 0.35
+  cylinders: 8
+  soundPitch: 1.1
+  soundRoughness: 0.5
+  length: 4.7
+  width: 2.06
+  wheelbase: 2.74
+  frontOverhangShare: 0.5
+  wheelRadius: 0.355
+  tireWidth: 0.33
+  groundClearance: 0.09
+  noseHeight: 0.5
+  hoodHeight: 0.76
+  deckHeight: 0.98
+  tailHeight: 0.95
+  roofHeight: 1.14
+  cabinFront: 0.68
+  cabinRear: 0.4
+  windscreenShare: 0.55
+  rearWindowShare: 0.38
+  roofWidth: 0.6
+  tumblehome: 0.2
+  squareness: 2.7
+  fenderBulge: 0.12
+  noseWidth: 0.76
+  waist: 0.86
+  tailWidth: 0.97
+  stockSpoiler: 2
+  headlightStyle: 1
+  taillightStyle: 0
+  sideIntakes: 1
+  hoodVents: 1
+  exhaustStyle: 1
+  defaultColor: {r: 1, g: 0.8, b: 0, a: 1}
+  defaultRimStyle: 2
+  defaultFinish: 1
+  defaultCaliperColor: {r: 1, g: 0.74, b: 0.02, a: 1}
+  defaultRimColor: {r: 0.06, g: 0.062, b: 0.068, a: 1}
+  modelPrefab: {fileID: 1587982791134541103, guid: b94ab266e74fb4c6392f2357d6e8aa06, type: 3}
+  modelYaw: 0
+  modelOffset: {x: 0, y: 0, z: 0}

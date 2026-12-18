@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7370dcc75c984466f8ab983c655fc60d, type: 3}
+  m_Name: noctis_gt
+  m_EditorClassIdentifier: Assembly-CSharp::VelocityX.VehicleData
+  id: noctis_gt
+  displayName: Noctis GT
+  maker: Velocity X
+  carClass: 0
+  description: A front-engined 2+2 grand tourer in matte black. Twin-turbo straight-six, rear-wheel drive, long power-dome hood.
+  price: 180000
+  topSpeedKmh: 300
+  zeroTo100: 3.6
+  powerKW: 390
+  massKg: 1720
+  grip: 1.75
+  handling: 1
+  brakeTorque: 4600
+  drivetrain: 0
+  gears: 8
+  redlineRpm: 7400
+  idleRpm: 850
+  driftiness: 0.55
+  cylinders: 6
+  soundPitch: 0.95
+  soundRoughness: 0.45
+  length: 4.8
+  width: 1.92
+  wheelbase: 2.86
+  frontOverhangShare: 0.45
+  wheelRadius: 0.345
+  tireWidth: 0.29
+  groundClearance: 0.12
+  noseHeight: 0.62
+  hoodHeight: 0.86
+  deckHeight: 1
+  tailHeight: 0.98
+  roofHeight: 1.38
+  cabinFront: 0.52
+  cabinRear: 0.3
+  windscreenShare: 0.5
+  rearWindowShare: 0.5
+  roofWidth: 0.72
+  tumblehome: 0.16
+  squareness: 2.4
+  fenderBulge: 0.08
+  noseWidth: 0.84
+  waist: 0.9
+  tailWidth: 0.95
+  stockSpoiler: 0
+  headlightStyle: 0
+  taillightStyle: 1
+  sideIntakes: 0
+  hoodVents: 0
+  exhaustStyle: 0
+  defaultColor: {r: 0.035, g: 0.035, b: 0.038, a: 1}
+  defaultRimStyle: 3
+  defaultFinish: 3
+  defaultCaliperColor: {r: 0.85, g: 0.06, b: 0.04, a: 1}
+  defaultRimColor: {r: 0.03, g: 0.03, b: 0.032, a: 1}
+  modelPrefab: {fileID: 6567601778539993650, guid: 998e3f58dd85f44ebb29205adddf7566, type: 3}
+  modelYaw: 0
+  modelOffset: {x: 0, y: 0, z: 0}
